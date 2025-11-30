@@ -1,0 +1,23 @@
+{
+  "name": "llama-llm-image-describe",
+  "version": "1.0.0",
+  "description": "Feed images to an Ollama LLM vision model and get descriptions.",
+  "main": "describe-image.js",
+  "type": "module",
+  "scripts": {
+    "describe": "node describe-image.js"
+  },
+  "keywords": [
+    "ollama",
+    "llm",
+    "vision",
+    "image",
+    "description"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {}
+}
